@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="hoanmy"
+version="1.0.0"
+displayName="Mythic Weapons"
+description="12 vu khi Mythic, moi cay 5 skill (Z X C V B)"
+[[dependencies.hoanmy]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.hoanmy]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

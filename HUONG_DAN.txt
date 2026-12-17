@@ -1,0 +1,9 @@
+CACH 1 - GitHub (khong can cai gi):
+ 1. Tao repository moi tren github.com.
+ 2. Giai nen file zip, tai TOAN BO noi dung thu muc hm len (ca thu muc an .github).
+    Neu keo tha khong thay .github: Add file > Create new file, ten .github/workflows/build.yml, dan noi dung vao.
+ 3. Vao tab Actions, doi chay xong, tai muc mod-jar, giai nen ra file .jar.
+CACH 2 - Tren may: cai JDK 17 va Gradle 8.8, mo terminal trong thu muc hm, chay: gradle build
+ File nam o build/libs.
+SAU DO: cai Forge 1.20.1 (ban 47.x), bo file .jar vao .minecraft/mods.
+Trong game: tab sang tao "Vu Khi Mythic". Cam vu khi, bam Z X C V B (doi trong Options > Controls).
